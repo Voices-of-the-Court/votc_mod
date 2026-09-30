@@ -1,5 +1,6 @@
 ﻿log_character_v2 = {
-	debug_log = log_character
+# 	debug_log = log_character
+	log_characterr = yes
 
 	#log_relations = yes
 	
@@ -550,4 +551,8 @@ log_relatives = {
 		debug_log = "VOTC:IN/;/sibling_eob/;/[PREV.Char.GetID]/;/[THIS.Char.GetID]/;/"
 	}
 
+}
+
+log_characterr = {
+	debug_log = "VOTC:IN/;/character/;/[THIS.Char.GetID]/;/[THIS.Char.GetTitledFirstNameNoTooltip]/;/[THIS.Char.GetFullNameNicknamedNoTooltipRegnal]/;/[THIS.Char.GetPrimaryTitle.GetNameNoTooltip]/;/[THIS.Char.GetSheHe]/;/[THIS.Char.GetAge]/;/[THIS.Char.GetGold]/;/[THIS.Char.GetOpinionOf(GetPlayer)]/;/[THIS.Char.GetSexuality]/;/[THIS.Char.GetAIPersonalityNoTooltip]/;/[THIS.Char.GetAIGreed]/;/[THIS.Char.IsIndependentRuler]/;/[THIS.Char.GetLiege.GetFullNameNicknamedNoTooltipRegnal]/;/[THIS.Char.GetConsort.GetFullNameNicknamedNoTooltipRegnal]/;/[THIS.Char.GetCulture.GetName]/;/[THIS.Char.GetFaith.GetName]/;/[THIS.Char.GetHouse.GetName]/;/[THIS.Char.IsRuler]/;/[THIS.Char.GetFirstNameNoTooltip]/;/[THIS.Char.GetCapitalLocation.GetNameNoTooltip]/;/[THIS.Char.GetTopLiege]/;/[THIS.Char.GetProwess]/;/[THIS.Char.IsKnight]/;/[THIS.Char.GetLiege.GetActiveLawInGroupWithFlag('realm_law').GetNameNoTooltip]/;/[THIS.Char.IsLandedRuler]/;/[THIS.Char.GetHeldCourtAndCouncilPositionsString]/;/[THIS.Char.GetPrimaryTitle.GetRankConcept]"
 }
