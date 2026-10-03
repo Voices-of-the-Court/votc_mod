@@ -218,16 +218,27 @@ window = {
 						hbox = {
 							layoutpolicy_horizontal = expanding
 							margin_bottom = 10
+							margin_top = -20
 
-							text_multi = {
-								margin_right = 20
-								max_width = 490
-								autoresize = yes
+							scrollbox = {
+								name = "letter_text_scroll"
+								size = { 580 740 }
+								blockoverride "scrollbox_background" {}
+								blockoverride "scrollbox_background_fade" {}
+								blockoverride "scrollbox_content" {
+									text_multi = {
+										margin_right = 20
+										max_width = 570
+										autoresize = yes
 
-								text = "[Localize('letter_message')]"
-								default_format = "#light_background;italic"
-								using = Font_Size_Medium
+										text = "[Localize('letter_message')]"
+										default_format = "#light_background;italic"
+										using = Font_Size_Medium
+									}
+								}
 							}
+
+
 
 							expand = {}
 						}
